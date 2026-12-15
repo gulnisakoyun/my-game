@@ -54,7 +54,7 @@ public class ComboManager : MonoBehaviour
 
         if (comboCount > 1)
         {
-            comboText.text = "COMBO x" + comboCount;
+            comboText.text = "×" + comboCount + "\n<size=42%><color=#FFFFFF><cspace=0.5em>COMBO</cspace></color></size>";
             comboText.gameObject.SetActive(true);
         }
         else

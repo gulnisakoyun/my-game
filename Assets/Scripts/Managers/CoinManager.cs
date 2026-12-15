@@ -18,7 +18,7 @@ public class CoinManager : MonoBehaviour
         coinCount++;
         if (coinText != null)
         {
-            coinText.text = "Coins: " + coinCount;
+            coinText.text = coinCount.ToString();
         }
     }
 
