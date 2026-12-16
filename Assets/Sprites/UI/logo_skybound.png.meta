@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: 797417dce198c794fb9ee23886d83693
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6073457517348698945
+    second: logo_skybound_0
+  - first:
+      213: -2027461877219580235
+    second: logo_skybound_1
+  - first:
+      213: -6907925471558858195
+    second: logo_skybound_2
+  - first:
+      213: 5404700212385527110
+    second: logo_skybound_3
+  - first:
+      213: 8535655598947337871
+    second: logo_skybound_4
+  - first:
+      213: 6599895555037612420
+    second: logo_skybound_5
+  - first:
+      213: -8907898442190854723
+    second: logo_skybound_6
+  - first:
+      213: -1110277461195420992
+    second: logo_skybound_7
+  - first:
+      213: -8972633492311802743
+    second: logo_skybound_8
+  - first:
+      213: 833801751878953043
+    second: logo_skybound_9
+  - first:
+      213: 586313845447391631
+    second: logo_skybound_10
+  - first:
+      213: 6792423411970761573
+    second: logo_skybound_11
+  - first:
+      213: 1810950233587147777
+    second: logo_skybound_12
+  - first:
+      213: -2477188030463139422
+    second: logo_skybound_13
+  - first:
+      213: -8157602567505211832
+    second: logo_skybound_14
+  - first:
+      213: 8936445353541044674
+    second: logo_skybound_15
+  - first:
+      213: 2982874530345205567
+    second: logo_skybound_16
+  - first:
+      213: -7245317662405327651
+    second: logo_skybound_17
+  - first:
+      213: -2710075544639658595
+    second: logo_skybound_18
+  - first:
+      213: 1843320427611111424
+    second: logo_skybound_19
+  - first:
+      213: -6866266696265850060
+    second: logo_skybound_20
+  - first:
+      213: 7709528207892166810
+    second: logo_skybound_21
+  - first:
+      213: 7431620089116676544
+    second: logo_skybound_22
+  - first:
+      213: 7587031543595396014
+    second: logo_skybound_23
+  - first:
+      213: 1160277866613240628
+    second: logo_skybound_24
+  - first:
+      213: -7957499616785736904
+    second: logo_skybound_25
+  - first:
+      213: -6301984209197662076
+    second: logo_skybound_26
+  - first:
+      213: -7783855464753712139
+    second: logo_skybound_27
+  - first:
+      213: 68542140158310994
+    second: logo_skybound_28
+  - first:
+      213: -5313221191952046590
+    second: logo_skybound_29
+  - first:
+      213: 8596345007415145498
+    second: logo_skybound_30
+  - first:
+      213: -1764629397935080630
+    second: logo_skybound_31
+  - first:
+      213: -5995825068366218218
+    second: logo_skybound_32
+  - first:
+      213: 4360570675085652864
+    second: logo_skybound_33
+  - first:
+      213: 7977022191410361338
+    second: logo_skybound_34
+  - first:
+      213: 5967173174957963011
+    second: logo_skybound_35
+  - first:
+      213: 6254892071569041864
+    second: logo_skybound_36
+  - first:
+      213: -661645835416374827
+    second: logo_skybound_37
+  - first:
+      213: -1059681478869819678
+    second: logo_skybound_38
+  - first:
+      213: -8853955086625160215
+    second: logo_skybound_39
+  - first:
+      213: -2039097980481934500
+    second: logo_skybound_40
+  - first:
+      213: 117318294851394259
+    second: logo_skybound_41
+  - first:
+      213: 4711996995427955326
+    second: logo_skybound_42
+  - first:
+      213: 7340663838272019473
+    second: logo_skybound_43
+  - first:
+      213: 3739827846655136133
+    second: logo_skybound_44
+  - first:
+      213: -4466931262705880745
+    second: logo_skybound_45
+  - first:
+      213: 8410142810736727215
+    second: logo_skybound_46
+  - first:
+      213: -1475461482500177721
+    second: logo_skybound_47
+  - first:
+      213: 1778460203252737756
+    second: logo_skybound_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: logo_skybound_0
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 596
+        width: 133
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb44108019eb6bba0800000000000000
+      internalID: -6073457517348698945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_1
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 599
+        width: 153
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b62ea42a220dd3e0800000000000000
+      internalID: -2027461877219580235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_2
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 599
+        width: 161
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a8cd4226e1220a0800000000000000
+      internalID: -6907925471558858195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 303
+        width: 216
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645b7b4353a510b40800000000000000
+      internalID: 5404700212385527110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_4
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 303
+        width: 273
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86845c1b8db47670800000000000000
+      internalID: 8535655598947337871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_5
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 303
+        width: 60
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48942b02a0a879b50800000000000000
+      internalID: 6599895555037612420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_6
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 303
+        width: 60
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db565f91099c06480800000000000000
+      internalID: -8907898442190854723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_7
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 303
+        width: 163
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca035318808790f0800000000000000
+      internalID: -1110277461195420992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_8
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 303
+        width: 60
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c7bf6b06dca7380800000000000000
+      internalID: -8972633492311802743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_9
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 303
+        width: 251
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358e7d19642429b00800000000000000
+      internalID: 833801751878953043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_10
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 277
+        width: 59
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89f8c40651032800800000000000000
+      internalID: 586313845447391631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_11
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 277
+        width: 78
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563609afa19834e50800000000000000
+      internalID: 6792423411970761573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_12
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 277
+        width: 69
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1046fd284a9c12910800000000000000
+      internalID: 1810950233587147777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_13
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 277
+        width: 69
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1256a6c924f9dd0800000000000000
+      internalID: -2477188030463139422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_14
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 277
+        width: 63
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e89098faf5ace80800000000000000
+      internalID: -8157602567505211832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_15
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 277
+        width: 63
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c90184a3b1a40c70800000000000000
+      internalID: 8936445353541044674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_16
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 277
+        width: 59
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f39c6d49c456920800000000000000
+      internalID: 2982874530345205567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_17
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 277
+        width: 132
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4877f29f5737b90800000000000000
+      internalID: -7245317662405327651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_18
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 277
+        width: 60
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95a74796a0e36ad0800000000000000
+      internalID: -2710075544639658595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_19
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 277
+        width: 70
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0004bfe992ac49910800000000000000
+      internalID: 1843320427611111424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_20
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 255
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433aafb91de16b0a0800000000000000
+      internalID: -6866266696265850060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_21
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 255
+        width: 63
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a983449ee0fbdfa60800000000000000
+      internalID: 7709528207892166810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_22
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 255
+        width: 81
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1d47db81b622760800000000000000
+      internalID: 7431620089116676544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_23
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 255
+        width: 81
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabefa7bdfc8a4960800000000000000
+      internalID: 7587031543595396014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_24
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 255
+        width: 71
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433fa3082922a1010800000000000000
+      internalID: 1160277866613240628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_25
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 255
+        width: 71
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bdd295248419190800000000000000
+      internalID: -7957499616785736904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_26
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 255
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48007a640cada88a0800000000000000
+      internalID: -6301984209197662076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_27
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 255
+        width: 112
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f33f5802b03af390800000000000000
+      internalID: -7783855464753712139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_28
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 255
+        width: 60
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25af74c96b283f000800000000000000
+      internalID: 68542140158310994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_29
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 255
+        width: 84
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206ee900a75a346b0800000000000000
+      internalID: -5313221191952046590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_30
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 233
+        width: 227
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14bea52d3a5c4770800000000000000
+      internalID: 8596345007415145498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_31
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 233
+        width: 230
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b3ed779e6c287e0800000000000000
+      internalID: -1764629397935080630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_32
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 233
+        width: 204
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c36a81edc8acca0800000000000000
+      internalID: -5995825068366218218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_33
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 233
+        width: 59
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083377afcebd38c30800000000000000
+      internalID: 4360570675085652864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_34
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 233
+        width: 93
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af33c644b6314be60800000000000000
+      internalID: 7977022191410361338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_35
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 233
+        width: 229
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307fb9e1368afc250800000000000000
+      internalID: 5967173174957963011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_36
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 212
+        width: 215
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9a7420337ddc650800000000000000
+      internalID: 6254892071569041864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_37
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 212
+        width: 187
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1f3e44e9c51d6f0800000000000000
+      internalID: -661645835416374827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_38
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 212
+        width: 173
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee57e43f414b41f0800000000000000
+      internalID: -1059681478869819678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_39
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 212
+        width: 59
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3c17c42ce602580800000000000000
+      internalID: -8853955086625160215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_40
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 212
+        width: 73
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b682bb03ba3b3e0800000000000000
+      internalID: -2039097980481934500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_41
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 212
+        width: 206
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da954a1e5cc0a100800000000000000
+      internalID: 117318294851394259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_42
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 195
+        width: 171
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72f0375d40646140800000000000000
+      internalID: 4711996995427955326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_43
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 190
+        width: 103
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c52cf4ed64fd560800000000000000
+      internalID: 7340663838272019473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_44
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 190
+        width: 101
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5815ef0bc9986e330800000000000000
+      internalID: 3739827846655136133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_45
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 195
+        width: 59
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7513452fea54202c0800000000000000
+      internalID: -4466931262705880745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_46
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 195
+        width: 53
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa49448d354d6b470800000000000000
+      internalID: 8410142810736727215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_47
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 195
+        width: 153
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c04ec7599b168be0800000000000000
+      internalID: -1475461482500177721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_skybound_48
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 111
+        width: 1122
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd66c06d12c5ea810800000000000000
+      internalID: 1778460203252737756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      logo_skybound_0: -6073457517348698945
+      logo_skybound_1: -2027461877219580235
+      logo_skybound_10: 586313845447391631
+      logo_skybound_11: 6792423411970761573
+      logo_skybound_12: 1810950233587147777
+      logo_skybound_13: -2477188030463139422
+      logo_skybound_14: -8157602567505211832
+      logo_skybound_15: 8936445353541044674
+      logo_skybound_16: 2982874530345205567
+      logo_skybound_17: -7245317662405327651
+      logo_skybound_18: -2710075544639658595
+      logo_skybound_19: 1843320427611111424
+      logo_skybound_2: -6907925471558858195
+      logo_skybound_20: -6866266696265850060
+      logo_skybound_21: 7709528207892166810
+      logo_skybound_22: 7431620089116676544
+      logo_skybound_23: 7587031543595396014
+      logo_skybound_24: 1160277866613240628
+      logo_skybound_25: -7957499616785736904
+      logo_skybound_26: -6301984209197662076
+      logo_skybound_27: -7783855464753712139
+      logo_skybound_28: 68542140158310994
+      logo_skybound_29: -5313221191952046590
+      logo_skybound_3: 5404700212385527110
+      logo_skybound_30: 8596345007415145498
+      logo_skybound_31: -1764629397935080630
+      logo_skybound_32: -5995825068366218218
+      logo_skybound_33: 4360570675085652864
+      logo_skybound_34: 7977022191410361338
+      logo_skybound_35: 5967173174957963011
+      logo_skybound_36: 6254892071569041864
+      logo_skybound_37: -661645835416374827
+      logo_skybound_38: -1059681478869819678
+      logo_skybound_39: -8853955086625160215
+      logo_skybound_4: 8535655598947337871
+      logo_skybound_40: -2039097980481934500
+      logo_skybound_41: 117318294851394259
+      logo_skybound_42: 4711996995427955326
+      logo_skybound_43: 7340663838272019473
+      logo_skybound_44: 3739827846655136133
+      logo_skybound_45: -4466931262705880745
+      logo_skybound_46: 8410142810736727215
+      logo_skybound_47: -1475461482500177721
+      logo_skybound_48: 1778460203252737756
+      logo_skybound_5: 6599895555037612420
+      logo_skybound_6: -8907898442190854723
+      logo_skybound_7: -1110277461195420992
+      logo_skybound_8: -8972633492311802743
+      logo_skybound_9: 833801751878953043
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
