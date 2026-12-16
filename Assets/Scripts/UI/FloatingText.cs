@@ -15,10 +15,18 @@ public class FloatingText : MonoBehaviour
         go.transform.position = position;
 
         TextMeshPro tmp = go.AddComponent<TextMeshPro>();
+
+        // Arayuzle ayni font (Montserrat): HUD'daki skor yazisinin fontunu kullan
+        if (ScoreManager.Instance != null && ScoreManager.Instance.scoreText != null)
+        {
+            tmp.font = ScoreManager.Instance.scoreText.font;
+        }
+
         tmp.text = message;
         tmp.fontSize = 4;
         tmp.color = color;
         tmp.alignment = TextAlignmentOptions.Center;
+        tmp.sortingOrder = GameFX.SortingOrder; // Arka planin ve oyun nesnelerinin onunde
 
         go.AddComponent<FloatingText>();
     }

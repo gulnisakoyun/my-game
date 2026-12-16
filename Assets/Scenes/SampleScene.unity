@@ -276,7 +276,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1207659422766664400, guid: 2f79587120a61d74bac12989cd2bd1ca, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -338,8 +338,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerFeedback
   squashScaleY: 0.7
   returnSpeed: 12
-  rocketColor: {r: 1, g: 0, b: 0, a: 1}
+  rocketColor: {r: 0.972549, g: 0.827451, b: 0.5529412, a: 1}
   doubleJumpColor: {r: 0, g: 1, b: 1, a: 1}
+  stretchAmount: 0.12
+  stretchVelocity: 20
+  tiltAngle: 10
+  tiltVelocity: 5
+  tiltSpeed: 10
+  trailInterval: 0.03
 --- !u!1 &54861337
 GameObject:
   m_ObjectHideFlags: 0

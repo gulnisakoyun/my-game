@@ -31,6 +31,7 @@ public class PlatformSpawner : MonoBehaviour
     private float highestY = 0f;
     private float lastPlatformX = 0f;
     private List<GameObject> spawnedPlatforms = new List<GameObject>();
+    private bool lastWasBreaking = false; // Bir onceki platform breaking miydi?
 
     float GetDifficultyFactor(float currentHeight)
     {
@@ -84,6 +85,8 @@ public class PlatformSpawner : MonoBehaviour
             bool isMystery = roll <= mysteryPlatformChance;
             bool isBreaking = !isMystery && roll <= (mysteryPlatformChance + currentBreakingChance);
             bool isMoving = !isMystery && !isBreaking && roll <= (mysteryPlatformChance + currentBreakingChance + currentMovingChance);
+            if (lastWasBreaking) isMoving = false; // Breaking'den hemen sonra moving gelmesin
+            lastWasBreaking = isBreaking;
 
             float effectiveXRange = isMoving ? Mathf.Max(xRange - movingPlatformMoveDistance, 1.5f) : xRange;
 
@@ -153,6 +156,8 @@ public class PlatformSpawner : MonoBehaviour
         bool isMystery = roll <= mysteryPlatformChance;
         bool isBreaking = !isMystery && roll <= (mysteryPlatformChance + currentBreakingChance);
         bool isMoving = !isMystery && !isBreaking && roll <= (mysteryPlatformChance + currentBreakingChance + currentMovingChance);
+        if (lastWasBreaking) isMoving = false; // Breaking'den hemen sonra moving gelmesin
+        lastWasBreaking = isBreaking;
 
         float effectiveXRange = isMoving ? Mathf.Max(xRange - movingPlatformMoveDistance, 1.5f) : xRange;
 
