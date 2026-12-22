@@ -29,6 +29,10 @@ public class MysteryPlatform : MonoBehaviour
         triggered = true;
         GiveRandomReward();
         StartCoroutine(PulseAnimation());
+
+        // Odul animasyonu: altin halka + kucuk parilti
+        GameFX.RingPulse(transform.position, GameFX.Gold, 3.2f, 0.45f);
+        GameFX.Burst(GetRewardPosition(), 10, 3f, 0.5f, 0.18f, GameFX.Gold, GameFX.White);
     }
 
     void GiveRandomReward()

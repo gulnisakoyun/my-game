@@ -14,6 +14,7 @@ public class MagnetEffect : MonoBehaviour
     private bool isActive = false;
     private Transform player;
     private List<Transform> pulledCoins = new List<Transform>();
+    private Coroutine magnetRoutine; // Aktif magnet sayaci
 
     void Awake()
     {
@@ -27,8 +28,9 @@ public class MagnetEffect : MonoBehaviour
 
     public void ActivateMagnet(float duration)
     {
-        StopCoroutine(nameof(MagnetTimer));
-        StartCoroutine(MagnetTimer(duration));
+        // Onceki sayaci durdur, yoksa yeni magnet erken kapanir
+        if (magnetRoutine != null) StopCoroutine(magnetRoutine);
+        magnetRoutine = StartCoroutine(MagnetTimer(duration));
     }
 
     IEnumerator MagnetTimer(float duration)

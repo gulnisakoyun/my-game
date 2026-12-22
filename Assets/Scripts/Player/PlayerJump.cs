@@ -57,11 +57,6 @@ public class PlayerJump : MonoBehaviour
                 rb.linearVelocity.x,
                 maxFallSpeed
             );
-
-            if (feedback != null)
-            {
-                feedback.PlayBounce();
-            }
         }
     }
 
@@ -97,6 +92,12 @@ public class PlayerJump : MonoBehaviour
             rb.linearVelocity.x,
             jumpForce
         );
+
+        // Iniste squash efekti
+        if (feedback != null)
+        {
+            feedback.PlayBounce();
+        }
 
         // Platformdan puan al
         if (collision.gameObject.CompareTag("Platform") &&
